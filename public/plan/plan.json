@@ -504,18 +504,6 @@
       "kind": "test"
     },
     {
-      "id": "e12",
-      "course": "EM",
-      "title": "Lab 2（iron-cored inductor）准备",
-      "blocks": 2,
-      "due": "2026-12-11",
-      "source": "Canvas Modules → Lab 2",
-      "standard": "读完实验说明，能说出每一步测什么、为什么",
-      "from": "2026-11-30",
-      "kind": "cw",
-      "fixed": "现场考核，占总评 10%，日期待公布"
-    },
-    {
       "id": "g01",
       "course": "MGT",
       "title": "Coursework：project cost 与 product cost 的金额来源、假设、边界",
@@ -618,30 +606,6 @@
       "from": "2026-11-30",
       "kind": "cw",
       "fixed": "12-04 14:00 截止"
-    },
-    {
-      "id": "p03",
-      "course": "ESP",
-      "title": "Peer review",
-      "blocks": 2,
-      "due": "2026-12-10",
-      "source": "Canvas ESP 提交项",
-      "standard": "逐项按 rubric 填完",
-      "from": "2026-12-05",
-      "kind": "cw",
-      "fixed": "12-11 14:00 截止"
-    },
-    {
-      "id": "p04",
-      "course": "ESP",
-      "title": "DXF 文件",
-      "blocks": 2,
-      "due": "2026-12-17",
-      "source": "Canvas ESP 提交项",
-      "standard": "文件逐项核对后提交",
-      "from": "2026-12-07",
-      "kind": "cw",
-      "fixed": "12-18 14:00 截止"
     }
   ],
   "deadlines": [
@@ -734,22 +698,6 @@
       "kind": "info"
     },
     {
-      "id": "d1211-esp-report",
-      "date": "2026-12-11",
-      "time": "14:00",
-      "course": "ESP",
-      "what": "Peer review 提交",
-      "kind": "report"
-    },
-    {
-      "id": "d1218-esp-report",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "course": "ESP",
-      "what": "DXF 提交",
-      "kind": "report"
-    },
-    {
       "id": "d1221-all-info",
       "date": "2026-12-21",
       "time": "",
@@ -759,18 +707,6 @@
     }
   ],
   "undated": [
-    {
-      "course": "EM",
-      "what": "Lab 2 iron-cored inductor：现场考核，占总评 10%，Canvas 写的是日期待公布"
-    },
-    {
-      "course": "ESP",
-      "what": "Canvas 上未交且没写截止：API Documentation、Sensor Circuit Schematic、Sensor Circuit PCB or Stripboard、Wiring Diagram"
-    },
-    {
-      "course": "SNS",
-      "what": "Second part of Lab 1: Training exercise for Lab 2，未交，没写截止"
-    },
     {
       "course": "MCE",
       "what": "Lecture 2、3、5、7、9、12、14、16、18 的 Review quiz 都还没做，没有截止，已并进对应单元"
