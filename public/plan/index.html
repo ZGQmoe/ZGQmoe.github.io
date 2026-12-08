@@ -219,18 +219,12 @@ function vDeadlines(t) {
   <section><h2>还没有日期的事项</h2><div class="card"><ul class="plain">${P.undated.map(x => `<li>${chip(x.course)}${esc(x.what)}</li>`).join('')}</ul></div></section>`;
 }
 const logged = (id, t) => (st.log[t] && st.log[t][id]) || 0;
-const snsTopics = [
-  ['逆变换', '接着做逆变换 60 题。订正后用变式复测 s 平移、部分分式和 sin/cos 分子。'],
-  ['ODE 与初值', '做后续 100 题里的对应题组。闭卷从微分方程写出 Y(s)，再求时域解。'],
-  ['系统响应与稳定性', '做后续 100 题里的对应题组。练极点、阶跃响应与初终值。'],
-  ['频率响应与 Bode', '做后续 100 题里的对应题组。从 H(s) 画图，再从图反推。'],
-  ['s 域电路', '用 §9.8 的 RC／RLC 题，从建模走到 H(s) 和时域响应。'],
-];
 function vSnsTopics() {
+  const us = P.units.filter(u => u.course === 'SNS' && u.kind !== 'cw').sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : 0);
   return `<section><h2>SNS · 一天结一个专题</h2><div class="card">
     <p>按顺序每次只做一个专题。独立做题，集中订正，再闭卷做同型题。还有卡点就接着做该专题。</p>
     <p>基础 80 题已对过，留二轮卷做错题复测。</p>
-    <ol>${snsTopics.map(([title, detail]) => `<li><strong>${esc(title)}</strong><p>${esc(detail)}</p></li>`).join('')}</ol>
+    <ol>${us.map(u => { const d = st.done[u.id]; return `<li${d ? ' class="muted"' : ''}><strong>${esc(u.title)}</strong> <span class="small muted">${d ? '完成于 ' + md(d) + ' ✓' : '目标 ' + md(u.due)}</span><p>${esc(u.standard)}</p><p class="small muted">${esc(u.source)}</p></li>`; }).join('')}</ol>
   </div></section>`;
 }
 

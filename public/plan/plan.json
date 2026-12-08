@@ -67,220 +67,6 @@
   ],
   "units": [
     {
-      "id": "s24",
-      "course": "SNS",
-      "title": "Laplace 讲义精读：定义、初值与 RC/RLC 响应",
-      "blocks": 1,
-      "from": "2026-11-17",
-      "due": "2026-11-17",
-      "source": "Canvas → Lecture Notes and Solution manual → Signals_and_System_15Nov.pdf，§8.2–8.4，从印刷页 170 读到 §8.5 Bode 图标题前",
-      "standard": "按原讲义读完 §8.2–8.4；在 RC 例题标出初值项，在 RLC 例题指出瞬态和稳态分别来自哪组极点；卡住的步骤记页码"
-    },
-    {
-      "id": "s05",
-      "course": "SNS",
-      "title": "Laplace 定义与 ROC",
-      "blocks": 2,
-      "due": "2026-11-18",
-      "source": "讲义 §8.2，pp.170–174",
-      "standard": "合上讲义：阶跃、指数、矩形脉冲各写出变换与 ROC，并判断虚轴是否在 ROC 内"
-    },
-    {
-      "id": "s01",
-      "course": "SNS",
-      "title": "Fourier Transform 性质与带宽",
-      "blocks": 2,
-      "due": "2026-11-19",
-      "source": "讲义 §7.3.3–7.4，pp.130–141",
-      "standard": "闭卷写出 multiplication、conjugation 性质，各用一次"
-    },
-    {
-      "id": "s06",
-      "course": "SNS",
-      "title": "用 Laplace 分析 LTI：导数带初值、部分分式、RC 阶跃",
-      "blocks": 2,
-      "due": "2026-11-20",
-      "source": "讲义 §8.3，pp.174–178",
-      "standard": "同一 RC 电路，分别算初始条件为零和非零时的输出"
-    },
-    {
-      "id": "s02",
-      "course": "SNS",
-      "title": "频域中的系统与无源滤波器",
-      "blocks": 2,
-      "due": "2026-11-21",
-      "source": "讲义 §7.5–7.6，pp.141–155",
-      "standard": "独立从输入频谱与 H(f) 得到输出"
-    },
-    {
-      "id": "s07",
-      "course": "SNS",
-      "title": "传递函数与一、二阶系统响应",
-      "blocks": 3,
-      "due": "2026-11-23",
-      "source": "讲义 §8.4，pp.178–189",
-      "standard": "从 ODE 得到 H(s)，写出阶跃响应，说明极点位置与响应形状的关系"
-    },
-    {
-      "id": "s03",
-      "course": "SNS",
-      "title": "FDom Exercises 1–10 全做",
-      "blocks": 3,
-      "due": "2026-11-24",
-      "source": "materials/weekly/2026-W43-frequency-domain",
-      "standard": "10 题第一遍不看答案，错题标错因"
-    },
-    {
-      "id": "s08",
-      "course": "SNS",
-      "title": "Bode 图",
-      "blocks": 2,
-      "due": "2026-11-26",
-      "source": "讲义 §8.5，pp.189–195",
-      "standard": "画一、二阶 Bode 图；由 Bode 图反推二阶传递函数（2025–26 卷 Q3 题型）"
-    },
-    {
-      "id": "s04",
-      "course": "SNS",
-      "title": "Ch.7 Problems 与 Exam questions",
-      "blocks": 3,
-      "due": "2026-11-27",
-      "source": "讲义 §7.7–7.8，pp.155–161",
-      "standard": "全部独立尝试，订正后合上答案重做关键步骤"
-    },
-    {
-      "id": "s09",
-      "course": "SNS",
-      "title": "Ch.8 Problems 与 Exam questions",
-      "blocks": 3,
-      "due": "2026-11-30",
-      "source": "讲义 §8.6–8.8，pp.195–202",
-      "standard": "全部独立尝试；逆变换与完整响应各至少两题无提示做对"
-    },
-    {
-      "id": "s10",
-      "course": "SNS",
-      "title": "s 域电路：元件模型、KVL/KCL、系统化分析",
-      "blocks": 3,
-      "due": "2026-12-02",
-      "source": "讲义 §9.2–9.5，pp.207–226",
-      "standard": "闭卷从 RC/RLC 电路选端口、列方程、求 H(s)"
-    },
-    {
-      "id": "s11",
-      "course": "SNS",
-      "title": "非零初始条件与运放有源电路（s 域滤波器）",
-      "blocks": 2,
-      "due": "2026-12-04",
-      "source": "讲义 §9.6–9.7，pp.226–239",
-      "standard": "带初值的电路求完整响应；写出一个有源滤波器的 H(s)"
-    },
-    {
-      "id": "s13",
-      "course": "SNS",
-      "title": "离散时间信号与系统、DT 卷积",
-      "blocks": 3,
-      "due": "2026-12-06",
-      "source": "讲义 Ch.12，pp.291–306（含 §12.5–12.6）",
-      "standard": "手算离散卷积；解释 aliasing",
-      "from": "2026-11-23"
-    },
-    {
-      "id": "s12",
-      "course": "SNS",
-      "title": "Ch.9 Problems",
-      "blocks": 3,
-      "due": "2026-12-07",
-      "source": "讲义 §9.8，pp.239–250",
-      "standard": "电路 → H(s) → 响应 → Bode 全流程至少两题"
-    },
-    {
-      "id": "s14",
-      "course": "SNS",
-      "title": "数值积分与微分",
-      "blocks": 2,
-      "due": "2026-12-09",
-      "source": "Canvas W10 对应讲次",
-      "standard": "按 Canvas 发布的题做完；能说明每种方法的误差来源",
-      "from": "2026-11-30"
-    },
-    {
-      "id": "s17",
-      "course": "SNS",
-      "title": "回补 Ch.2：信号运算与基本信号",
-      "blocks": 2,
-      "due": "2026-12-10",
-      "source": "讲义 §2.6–2.8，pp.35–40",
-      "standard": "Problems 与 Exam questions 闭卷做完"
-    },
-    {
-      "id": "s18",
-      "course": "SNS",
-      "title": "回补 Ch.3：系统性质",
-      "blocks": 2,
-      "due": "2026-12-11",
-      "source": "讲义 §3.5–3.7，pp.59–65",
-      "standard": "对给定系统判断线性、时不变、因果、稳定并写理由"
-    },
-    {
-      "id": "s20",
-      "course": "SNS",
-      "title": "Ch.4–5：二极管与整流电路、运放积分器与微分器",
-      "blocks": 2,
-      "due": "2026-12-12",
-      "source": "讲义 pp.67–100",
-      "standard": "画半波、桥式整流的输出波形；写出运放积分器、微分器的输入输出关系"
-    },
-    {
-      "id": "s23",
-      "course": "SNS",
-      "title": "Ch.10–11：非理想运放动态、DC 电机与二阶传递函数",
-      "blocks": 2,
-      "due": "2026-12-15",
-      "source": "讲义 pp.251–290",
-      "standard": "写出单极点运放模型的闭环传递函数；由 DC 电机模型得到二阶传递函数并说明阻尼的影响"
-    },
-    {
-      "id": "s19",
-      "course": "SNS",
-      "title": "回补 Ch.6：图解卷积、RC ODE → h(t)、s(t)、DC gain",
-      "blocks": 3,
-      "due": "2026-12-13",
-      "source": "讲义 §6.2–6.8，pp.103–119",
-      "standard": "画出卷积重叠区间；独立从 RC ODE 得到 step response、impulse response 和 DC gain"
-    },
-    {
-      "id": "s15",
-      "course": "SNS",
-      "title": "离散时间 Fourier",
-      "blocks": 3,
-      "due": "2026-12-14",
-      "source": "讲义 Ch.13，pp.307–324（含 §13.5–13.6）",
-      "standard": "DTFS、DTFT 各算一题；写出 DT 系统的频率响应",
-      "from": "2026-12-07"
-    },
-    {
-      "id": "s21",
-      "course": "SNS",
-      "title": "2023–24 卷四题闭卷诊断（120 分钟）+ 逐小问订正",
-      "blocks": 3,
-      "due": "2026-12-17",
-      "source": "复习文件夹 EEEN20131/2023-24_Exam_Paper.pdf，官方解答同目录",
-      "standard": "四道大题都有独立作答；每个失分点记原因",
-      "from": "2026-12-12",
-      "kind": "test"
-    },
-    {
-      "id": "s16",
-      "course": "SNS",
-      "title": "z-transform 与离散滤波器",
-      "blocks": 3,
-      "due": "2026-12-18",
-      "source": "讲义 Ch.14，pp.325–335（含 §14.6–14.7）",
-      "standard": "求 z 变换与 ROC；由差分方程得到 H(z) 并判断稳定性",
-      "from": "2026-12-10"
-    },
-    {
       "id": "s22",
       "course": "SNS",
       "title": "Lab 3 准备与上机",
@@ -606,6 +392,116 @@
       "from": "2026-11-30",
       "kind": "cw",
       "fixed": "12-04 14:00 截止"
+    },
+    {
+      "id": "s25",
+      "course": "SNS",
+      "title": "专题 1 · 逆变换",
+      "blocks": 3,
+      "due": "2026-12-08",
+      "source": "GPT 出的逆变换 60 题；Laplace 变换表 §8.9（p.202）",
+      "standard": "60 题做完并集中订正；再用变式闭卷复测 s 平移、部分分式、sin/cos 分子"
+    },
+    {
+      "id": "s26",
+      "course": "SNS",
+      "title": "专题 2 · ODE 与初值",
+      "blocks": 3,
+      "due": "2026-12-09",
+      "source": "后续 100 题里的 ODE 与初值题组；讲义 §8.3，pp.174–178",
+      "standard": "闭卷从微分方程（含非零初值）写出 Y(s)，再求时域解；订正后做同型题"
+    },
+    {
+      "id": "s27",
+      "course": "SNS",
+      "title": "专题 3 · 系统响应与稳定性",
+      "blocks": 3,
+      "due": "2026-12-10",
+      "source": "后续 100 题里的系统响应题组；讲义 §8.4，pp.178–189",
+      "standard": "从 ODE 得 H(s)；由极点判断稳定性和阶跃响应形状；会用初值、终值定理"
+    },
+    {
+      "id": "s28",
+      "course": "SNS",
+      "title": "专题 4 · 频率响应与 Bode",
+      "blocks": 3,
+      "due": "2026-12-11",
+      "source": "后续 100 题里的 Bode 题组；讲义 §8.5，pp.189–195",
+      "standard": "从 H(s) 画一、二阶 Bode 图；由 Bode 图反推传递函数（2025–26 卷 Q3 题型）"
+    },
+    {
+      "id": "s29",
+      "course": "SNS",
+      "title": "专题 5 · s 域电路",
+      "blocks": 3,
+      "due": "2026-12-12",
+      "source": "讲义 §9.2–9.7，pp.207–239；§9.8 Problems",
+      "standard": "RC/RLC（含非零初值、运放有源滤波）从建模到 H(s) 和时域响应，§9.8 至少两题全流程"
+    },
+    {
+      "id": "s30",
+      "course": "SNS",
+      "title": "专题 6 · Fourier 性质与频域系统",
+      "blocks": 3,
+      "due": "2026-12-13",
+      "source": "讲义 §7.3.3–7.6，pp.130–155；FDom Exercises 1–10",
+      "standard": "闭卷用 FT 性质算题；由输入频谱和 H(f) 得输出；FDom 10 题第一遍不看答案"
+    },
+    {
+      "id": "s31",
+      "course": "SNS",
+      "title": "专题 7 · Fourier 题组",
+      "blocks": 3,
+      "due": "2026-12-14",
+      "source": "讲义 §7.7–7.8，pp.155–161",
+      "standard": "Ch.7 Problems 与 Exam questions 独立做完，订正后合上答案重做关键步骤"
+    },
+    {
+      "id": "s32",
+      "course": "SNS",
+      "title": "专题 8 · 时域基础：信号、系统性质、卷积",
+      "blocks": 3,
+      "due": "2026-12-15",
+      "source": "讲义 §2.6–2.8、§3.5–3.7、§6.2–6.8",
+      "standard": "判断线性/时不变/因果/稳定并写理由；画图解卷积重叠区间；从 RC ODE 得 h(t)、s(t)、DC gain"
+    },
+    {
+      "id": "s33",
+      "course": "SNS",
+      "title": "专题 9 · 离散时间信号与 DT 卷积",
+      "blocks": 3,
+      "due": "2026-12-16",
+      "source": "讲义 Ch.12，pp.291–306",
+      "standard": "手算离散卷积；解释 aliasing；§12.6 Exam questions 做完",
+      "from": "2026-11-23"
+    },
+    {
+      "id": "s34",
+      "course": "SNS",
+      "title": "专题 10 · DTFS 与 DTFT",
+      "blocks": 3,
+      "due": "2026-12-17",
+      "source": "讲义 Ch.13，pp.307–324",
+      "standard": "DTFS、DTFT 各算一题；写出 DT 系统频率响应；§13.6 Exam questions 做完"
+    },
+    {
+      "id": "s35",
+      "course": "SNS",
+      "title": "专题 11 · z 变换与离散滤波器",
+      "blocks": 3,
+      "due": "2026-12-18",
+      "source": "讲义 Ch.14，pp.325–335",
+      "standard": "求 z 变换与 ROC；由差分方程得 H(z) 并判断稳定性；§14.7 Exam questions 做完",
+      "from": "2026-12-10"
+    },
+    {
+      "id": "s36",
+      "course": "SNS",
+      "title": "专题 12 · 电路杂项：整流、运放、DC 电机、数值方法",
+      "blocks": 3,
+      "due": "2026-12-19",
+      "source": "讲义 Ch.4–5（pp.67–100）、Ch.10–11（pp.251–290）；Canvas W10 数值积分与微分",
+      "standard": "画整流输出波形；写运放积分/微分器与单极点运放闭环 H(s)；由 DC 电机模型得二阶 H(s)；说明数值方法误差来源"
     }
   ],
   "deadlines": [
@@ -764,7 +660,7 @@
       "title": "EMgmt 诊断",
       "items": [
         "EMgmt 2023–24 卷，60 分钟 + 订正",
-        "SNS 离校前那套 2023–24 的错题限时重做"
+        "SNS 2023–24 整卷，120 分钟闭卷 + 逐小问订正"
       ]
     },
     {
