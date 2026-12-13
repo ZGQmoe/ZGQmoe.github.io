@@ -137,7 +137,7 @@ ul.plain{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;f
   <main id="view"></main>
 </div>
 <script type="module">
-import { addDays, diffDays, wd, WD, md, emptyState, normState, loadPlan, blocksOf, remOf, schedule, reviewLoad, dueReviews, merge3, countDiff } from './core.js';
+import { addDays, diffDays, wd, WD, md, emptyState, normState, loadPlan, blocksOf, remOf, remNow, schedule, reviewLoad, dueReviews, merge3, countDiff } from './core.js';
 
 const KEY = 'countdown-plan-local-v2';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -184,7 +184,7 @@ function unitDetail(u) {
 }
 function strip(t, s) {
   const D = P.dates;
-  const remB = P.units.reduce((a, u) => a + remOf(u, st), 0);
+  const remB = P.units.reduce((a, u) => a + remNow(u, st), 0);
   const todayB = (s.days.find(x => x.d === t) || { items: [] }).items.reduce((a, i) => a + i.n, 0);
   const revMin = dueReviews(P, st, t).reduce((a, x) => a + x.r.min, 0);
   const tiles = [
@@ -220,11 +220,12 @@ function vDeadlines(t) {
 }
 const logged = (id, t) => (st.log[t] && st.log[t][id]) || 0;
 function vSnsTopics() {
-  const us = P.units.filter(u => u.course === 'SNS' && u.kind !== 'cw').sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : 0);
+  const k = u => u.defer || u.due;
+  const us = P.units.filter(u => u.course === 'SNS' && u.kind !== 'cw').sort((a, b) => k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : 0);
   return `<section><h2>SNS · 一天结一个专题</h2><div class="card">
     <p>按顺序每次只做一个专题。独立做题，集中订正，再闭卷做同型题。还有卡点就接着做该专题。</p>
-    <p>基础 80 题已对过，留二轮卷做错题复测。</p>
-    <ol>${us.map(u => { const d = st.done[u.id]; return `<li${d ? ' class="muted"' : ''}><strong>${esc(u.title)}</strong> <span class="small muted">${d ? '完成于 ' + md(d) + ' ✓' : '目标 ' + md(u.due)}</span><p>${esc(u.standard)}</p><p class="small muted">${esc(u.source)}</p></li>`; }).join('')}</ol>
+    <p>离校前做 Laplace 线（专题 2–4）；时域、Fourier、离散这几个专题放到假期，用题册 11、13、15 纸质做。</p>
+    <ol>${us.map(u => { const d = st.done[u.id]; return `<li${d ? ' class="muted"' : ''}><strong>${esc(u.title)}</strong> <span class="small muted">${d ? '完成于 ' + md(d) + ' ✓' : u.defer ? md(u.defer) + ' 纸质做，见假期表' : '目标 ' + md(u.due)}</span><p>${esc(u.standard)}</p><p class="small muted">${esc(u.source)}</p></li>`; }).join('')}</ol>
   </div></section>`;
 }
 
@@ -284,13 +285,13 @@ function vSched(t, s) {
 }
 function vHoliday(t, asToday) {
   const box = (d, j, it) => `<label class="chk"><input type="checkbox" data-act="hol" data-key="${d}#${j}" ${st.hol[d + '#' + j] ? 'checked' : ''}><span>${esc(it)}</span></label>`;
-  let h = `<section><h2>假期纸质刷题 <span class="muted small">${md(addDays(P.dates.leave, 1))} – ${md(P.dates.back)}</span></h2>`;
+  let h = `<section><h2>假期刷题与考试周 <span class="muted small">${md(addDays(P.dates.leave, 1))} – ${md(P.holiday[P.holiday.length - 1].date)}，${md(P.dates.back)} 前无电脑、纸质</span></h2>`;
   if (asToday) { const row = P.holiday.find(x => x.date === t);
     if (row) h += `<div class="card"><div class="title">今天 ${md(t)} ${WD[wd(t)]}：${esc(row.title)}</div>${row.items.map((it, j) => box(row.date, j, it)).join('') || '<span class="muted">休息</span>'}</div>`; }
   h += `<div class="card">`;
   P.holiday.forEach(({ date: d, title, items }) => {
     h += `<div class="day${d === t ? ' today' : ''}"><div class="d">${md(d)} ${WD[wd(d)]}</div><div><div class="title">${esc(title)}</div>${items.map((it, j) => box(d, j, it)).join('')}</div></div>`; });
-  h += `</div><div class="note">考试总表公布后，把每科最后两次整卷模拟挪到考前 10–7 天和 6–3 天。</div></section>
+  h += `</div><div class="note">每天约 3–4 小时，括号里是估计用时。没做完的挪到弹性日（1/7），不要删。</div></section>
   <section><h2>离校前打印</h2><div class="card"><ul class="plain">${P.print.map(p => `<li><b>${esc(p.course)}</b>：${esc(p.what)}</li>`).join('')}</ul></div></section>`;
   return h;
 }
@@ -307,8 +308,8 @@ function vTimeline(t, s) {
   const totals = {}; s.days.forEach(day => { totals[day.d] = day.items.reduce((a, i) => a + i.n, 0); });
   h += `<div class="tl-row" style="${cols}"><div class="tl-l"><b>每天合计</b><span class="small muted">块</span></div>${days.map(d => `<div class="tl-c num${d === t ? ' now' : ''}" style="${totals[d] ? 'background:var(--soft)' : ''}">${d < t ? '' : totals[d] || ''}</div>`).join('')}</div>`;
   Object.keys(P.courses).forEach(c => {
-    const us = P.units.filter(u => u.course === c);
-    const tot = us.reduce((a, u) => a + blocksOf(u, st), 0), rem = us.reduce((a, u) => a + remOf(u, st), 0);
+    const us = P.units.filter(u => u.course === c && (!u.defer || st.done[u.id]));
+    const tot = us.reduce((a, u) => a + blocksOf(u, st), 0), rem = us.reduce((a, u) => a + remNow(u, st), 0);
     const per = {}; us.forEach(u => { const a = al[u.id]; if (a) Object.keys(a.per).forEach(d => { per[d] = (per[d] || 0) + a.per[d]; }); });
     const dls = P.deadlines.filter(x => x.course === c);
     h += `<div class="tl-row course" style="${cols};color:var(--c-${c});--cc:var(--c-${c})"><div class="tl-l"><b>${P.courses[c].code}</b><span class="small num">剩 ${rem}/${tot} 块</span></div>${
@@ -340,7 +341,7 @@ function vUnits(t) {
       <div class="small muted">${esc(P.courses[c].exam)}</div><div class="card">`;
     us.forEach(u => { const d = st.done[u.id];
       h += `<div class="unit${d ? ' done' : ''}"><div><div class="title">${esc(u.title)}${u.kind === 'cw' ? '<span class="tag">coursework</span>' : u.kind === 'test' ? '<span class="tag">闭卷诊断</span>' : ''}</div>
-        <div class="small muted">${d ? '完成于 ' + md(d) : '截止 ' + md(u.due)}${u.fixed ? ' · ' + esc(u.fixed) : ''} · <span class="num">${st.part[u.id] || 0}/${blocksOf(u, st)}</span> 块 · ${esc(u.source)}</div></div>
+        <div class="small muted">${d ? '完成于 ' + md(d) : u.defer ? '挪到 ' + md(u.defer) + '（见假期表）' : '截止 ' + md(u.due)}${u.fixed ? ' · ' + esc(u.fixed) : ''} · <span class="num">${st.part[u.id] || 0}/${blocksOf(u, st)}</span> 块 · ${esc(u.source)}</div></div>
         <div class="acts">${d ? `<button class="btn tog on" aria-pressed="true" data-act="undo" data-id="${u.id}">已完成 ✓</button>` :
           `<button class="btn ghost" data-act="adj" data-id="${u.id}" data-n="-1" aria-label="减少一块">−</button><button class="btn ghost" data-act="adj" data-id="${u.id}" data-n="1" aria-label="增加一块">+</button>${pullBtn(u, t)}<button class="btn tog" aria-pressed="false" data-act="done" data-id="${u.id}">未完成</button>`}</div></div>`; });
     h += `</div></section>`; });

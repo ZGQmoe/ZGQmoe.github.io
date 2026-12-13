@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadPlan, normState, schedule, dueReviews, WD, wd, md, remOf } from './core.js';
+import { loadPlan, normState, schedule, dueReviews, WD, wd, md, remOf, remNow } from './core.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const errs = [];
@@ -21,6 +21,7 @@ P.units.forEach(u => {
   if (!Number.isInteger(u.blocks) || u.blocks < 1) errs.push(`${u.id}: blocks 要是 ≥1 的整数`);
   if (!isDate(u.due) || !isDate(u.from)) errs.push(`${u.id}: due / from 不是日期`);
   if (!['learn', 'test', 'cw'].includes(u.kind)) errs.push(`${u.id}: kind 只能是 learn / test / cw`);
+  if (u.defer && !raw.holiday.some(h => h.date === u.defer)) errs.push(`${u.id}: defer ${u.defer} 在 holiday 里没有这一天`);
 });
 const dids = new Set();
 raw.deadlines.forEach(d => {
@@ -44,7 +45,7 @@ if (errs.length) { errs.forEach(e => console.error('✗ ' + e)); process.exit(1)
 
 const day = process.argv[2] || new Date().toISOString().slice(0, 10), n = Number(process.argv[3] || 5);
 const s = schedule(P, st, day);
-console.log(`✓ 校验通过：${P.units.length} 个单元，已完成 ${Object.keys(st.done).length}，剩余 ${P.units.reduce((a, u) => a + remOf(u, st), 0)} 块`);
+console.log(`✓ 校验通过：${P.units.length} 个单元，已完成 ${Object.keys(st.done).length}，离校前剩余 ${P.units.reduce((a, u) => a + remNow(u, st), 0)} 块，挪到假期表 ${P.units.filter(u => u.defer && !st.done[u.id]).length} 个单元`);
 if (s.overflow.length) console.log(`! 离校前排不完：${s.overflow.map(o => o.id + '×' + o.n).join(' ')}`);
 s.days.slice(0, n).forEach(d => console.log(`  ${md(d.d)} ${WD[wd(d.d)]}  ${d.items.map(i => `${P.byId[i.id].course} ${P.byId[i.id].title}×${i.n}${i.late ? '(晚)' : ''}`).join(' | ') || '—'}`));
 const rv = dueReviews(P, st, day);

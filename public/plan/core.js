@@ -29,12 +29,14 @@ export function normState(plan, s) {
 // 把计划数据展开成页面用的结构：单元补默认值，建索引
 export function loadPlan(raw) {
   const start = raw.dates.start;
-  const units = raw.units.map(u => ({ kind: 'learn', from: start, fixed: '', ...u }));
+  const units = raw.units.map(u => ({ kind: 'learn', from: start, fixed: '', defer: '', ...u }));
   return { ...raw, units, byId: Object.fromEntries(units.map(u => [u.id, u])), dlById: Object.fromEntries(raw.deadlines.map(d => [d.id, d])) };
 }
 
 export const blocksOf = (u, st) => Math.max(1, u.blocks + (st.adj[u.id] || 0));
 export const remOf = (u, st) => st.done[u.id] ? 0 : Math.max(1, blocksOf(u, st) - (st.part[u.id] || 0));
+// defer：单元挪到假期表或考前那一天做（纸质/速通），离校前的日程不再排它
+export const remNow = (u, st) => u.defer ? 0 : remOf(u, st);
 
 // coursework 提前两天做完；「提前做」(pull) 的单元从那天起排在最前面
 function prio(u, st, d) {
@@ -46,7 +48,7 @@ function prio(u, st, d) {
 export function schedule(plan, st, today) {
   const { start, lastStudy } = plan.dates;
   const first = today < start ? start : today;
-  const rem = {}; plan.units.forEach(u => { rem[u.id] = remOf(u, st); });
+  const rem = {}; plan.units.forEach(u => { rem[u.id] = remNow(u, st); });
   const days = [], finish = {};
   for (let d = first; d <= lastStudy; d = addDays(d, 1)) {
     let cap = Math.max(0, st.cap[wd(d)] || 0);

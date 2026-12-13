@@ -6,38 +6,38 @@
     "lastStudy": "2026-12-19",
     "leave": "2026-12-20",
     "back": "2027-01-13",
-    "exam": "2027-01-14"
+    "exam": "2027-01-18"
   },
   "blockMinutes": 50,
   "defaultCapacity": [
-    6,
-    3,
-    3,
-    5,
     4,
-    3,
-    6
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
   ],
   "courses": {
     "SNS": {
       "code": "EEEN20131",
       "name": "Signals and Systems",
-      "exam": "笔试 80%，2 小时，四道大题"
+      "exam": "笔试 80%，今年 3 小时（往年卷 2 小时），四道大题；1/26 14:00"
     },
     "MCE": {
       "code": "EEEN20011",
       "name": "Microcontroller Engineering",
-      "exam": "笔试 80%，2 小时，10 题"
+      "exam": "笔试 80%，2 小时，10 题；1/18 09:45"
     },
     "EM": {
       "code": "EEEN20121",
       "name": "Electromagnetic Fields",
-      "exam": "笔试 80%，2 小时"
+      "exam": "笔试 80%，2 小时；1/29 09:45；目标中等，考前两天速通"
     },
     "MGT": {
       "code": "EEEN20051",
       "name": "Engineering Management",
-      "exam": "往年卷 1 小时；今年权重待核对"
+      "exam": "笔试 1 小时，今年占 50%；1/21 09:45；考前两天速通"
     },
     "ESP": {
       "code": "EEEN21000",
@@ -83,54 +83,60 @@
       "course": "MCE",
       "title": "Interrupts、exceptions、STM32 中断（L10–12）",
       "blocks": 3,
-      "due": "2026-11-22",
-      "source": "Combined Notes Lecture 10–12；Canvas Lecture 12 Review quiz",
-      "standard": "解释 maskable interrupt、PRIMASK、EXTI 触发方式；读一段 ISR 代码说出执行顺序"
+      "due": "2026-12-16",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T6 中断；Combined Notes Lecture 10–12；Canvas Lecture 12 Review quiz",
+      "standard": "解释 maskable interrupt、PRIMASK、EXTI 触发方式；读一段 ISR 代码说出执行顺序；题册 T6 的原题和补充题做完并对答案",
+      "from": "2026-12-16"
     },
     {
       "id": "m06",
       "course": "MCE",
       "title": "Timers 与 STM32 定时器（L13–14）",
       "blocks": 2,
-      "due": "2026-11-24",
-      "source": "Combined Notes Lecture 13–14；Canvas Lecture 14 Review quiz",
-      "standard": "手算 prescaler、计数上限与定时周期"
+      "due": "2026-12-17",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T7 定时器；Combined Notes Lecture 13–14；Canvas Lecture 14 Review quiz",
+      "standard": "手算 prescaler、计数上限与定时周期；题册 T7 的原题和补充题做完并对答案",
+      "from": "2026-12-17"
     },
     {
       "id": "m01",
       "course": "MCE",
       "title": "嵌入式系统概念、STM32F401RE 架构与 memory map（L1–2）",
       "blocks": 2,
-      "due": "2026-11-25",
-      "source": "Combined Notes Lecture 1–2；Canvas Lecture 2 Review quiz",
-      "standard": "闭卷回答地址空间大小、memory mapping、三级流水线"
+      "due": "2026-12-13",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T1 嵌入式 + T2 架构；Combined Notes Lecture 1–2；Canvas Lecture 2 Review quiz",
+      "standard": "闭卷回答地址空间大小、memory mapping、三级流水线；题册 T1 的原题和补充题做完并对答案",
+      "from": "2026-12-13"
     },
     {
       "id": "m02",
       "course": "MCE",
       "title": "Digital IO / GPIO（L3）",
       "blocks": 1,
-      "due": "2026-11-26",
-      "source": "Combined Notes Lecture 3；Canvas Lecture 3 Review quiz",
-      "standard": "画出 GPIO 输入级简图并说明两种输出模式"
+      "due": "2026-12-14",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T3 GPIO；Combined Notes Lecture 3；Canvas Lecture 3 Review quiz",
+      "standard": "画出 GPIO 输入级简图并说明两种输出模式；题册 T3 的原题和补充题做完并对答案",
+      "from": "2026-12-14"
     },
     {
       "id": "m03",
       "course": "MCE",
       "title": "Mbed 抽象与 C++ 类（L4–7）",
       "blocks": 3,
-      "due": "2026-11-29",
-      "source": "Combined Notes Lecture 4–7；code/EEEN20011_Button_Class_Practice；Canvas Lecture 5、7 Review quiz",
-      "standard": "闭卷解释 `LED red(D5);` 里的 object、argument、constructor、member initializer list；说清 overloading、const、selector/modifier"
+      "due": "2026-12-14",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T4 抽象与 OOP；Combined Notes Lecture 4–7；code/EEEN20011_Button_Class_Practice；Canvas Lecture 5、7 Review quiz",
+      "standard": "闭卷解释 `LED red(D5);` 里的 object、argument、constructor、member initializer list；说清 overloading、const、selector/modifier；题册 T4 的原题和补充题做完并对答案",
+      "from": "2026-12-14"
     },
     {
       "id": "m04",
       "course": "MCE",
       "title": "ADC：sample-hold、逐次逼近、量化计算（L8–9）",
       "blocks": 2,
-      "due": "2026-12-01",
-      "source": "Combined Notes Lecture 8–9；Canvas Lecture 9 Review quiz",
-      "standard": "画 sample-hold 级；算 n 位 ADC 的分辨率与量化结果"
+      "due": "2026-12-15",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T5 ADC；Combined Notes Lecture 8–9；Canvas Lecture 9 Review quiz",
+      "standard": "画 sample-hold 级；算 n 位 ADC 的分辨率与量化结果；题册 T5 的原题和补充题做完并对答案",
+      "from": "2026-12-15"
     },
     {
       "id": "m07",
@@ -148,20 +154,20 @@
       "course": "MCE",
       "title": "Inheritance 与 C++ 内存分配（L15–16）",
       "blocks": 2,
-      "due": "2026-12-05",
-      "source": "Combined Notes Lecture 15–16；Canvas Lecture 16 Review quiz",
-      "standard": "写一个派生类；说明 stack 与 heap 分配的区别和风险",
-      "from": "2026-11-23"
+      "due": "2026-12-18",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T8 继承与内存；Combined Notes Lecture 15–16；Canvas Lecture 16 Review quiz",
+      "standard": "写一个派生类；说明 stack 与 heap 分配的区别和风险；题册 T8 的原题和补充题做完并对答案",
+      "from": "2026-12-18"
     },
     {
       "id": "m09",
       "course": "MCE",
       "title": "串行通信与 USART（L17–18）",
       "blocks": 3,
-      "due": "2026-12-10",
-      "source": "Combined Notes Lecture 17–18；Canvas Lecture 18 Review quiz",
-      "standard": "画一帧 UART 时序；算波特率相关参数",
-      "from": "2026-11-30"
+      "due": "2026-12-19",
+      "source": "MC 专题考题册（Jan2027/0118_Microcontroller/00_专题考题册/11，答案 12） T9 串口；Combined Notes Lecture 17–18；Canvas Lecture 18 Review quiz",
+      "standard": "画一帧 UART 时序；算波特率相关参数；题册 T9 的原题和补充题做完并对答案",
+      "from": "2026-12-19"
     },
     {
       "id": "m10",
@@ -171,7 +177,8 @@
       "due": "2026-12-15",
       "source": "Combined Notes Lecture 19–20",
       "standard": "比较几种协议的连线与时序；解释缓冲区为什么需要",
-      "from": "2026-12-07"
+      "from": "2026-12-07",
+      "defer": "2026-12-22"
     },
     {
       "id": "m11",
@@ -180,7 +187,8 @@
       "blocks": 3,
       "due": "2026-12-17",
       "source": "materials/core/EEEN20011 - Example Programs.pdf",
-      "standard": "每个例程先写出预期行为再对照；能定位一处故障"
+      "standard": "每个例程先写出预期行为再对照；能定位一处故障",
+      "defer": "2027-01-14"
     },
     {
       "id": "e01",
@@ -189,7 +197,8 @@
       "blocks": 2,
       "due": "2026-11-21",
       "source": "Canvas Modules W1–2；自测：Coulomb's law Quiz、Electric field Quiz、Electric potential Quiz",
-      "standard": "闭卷写定义；算点电荷系的 E 与电位；三个 quiz 做完"
+      "standard": "闭卷写定义；算点电荷系的 E 与电位；三个 quiz 做完",
+      "defer": "2027-01-27"
     },
     {
       "id": "e06",
@@ -198,7 +207,8 @@
       "blocks": 2,
       "due": "2026-11-22",
       "source": "Canvas Modules W8",
-      "standard": "写出矢量形式并算直导线、圆环的 B"
+      "standard": "写出矢量形式并算直导线、圆环的 B",
+      "defer": "2027-01-27"
     },
     {
       "id": "e05",
@@ -218,7 +228,8 @@
       "blocks": 3,
       "due": "2026-11-25",
       "source": "Canvas Modules W2–3；自测：E flux, density and Gauss's law",
-      "standard": "每题写出所选曲面和选它的理由，独立推导 E；quiz 做完"
+      "standard": "每题写出所选曲面和选它的理由，独立推导 E；quiz 做完",
+      "defer": "2027-01-27"
     },
     {
       "id": "e03",
@@ -227,7 +238,8 @@
       "blocks": 2,
       "due": "2026-11-28",
       "source": "Canvas Modules W3–4；自测：Current flow Quiz、Kirchhoff's current law Quiz、Conductor and insulator Quiz",
-      "standard": "推导半球接地电极的 J、电压与电阻（旧卷 Q1 题型）；三个 quiz 做完"
+      "standard": "推导半球接地电极的 J、电压与电阻（旧卷 Q1 题型）；三个 quiz 做完",
+      "defer": "2027-01-27"
     },
     {
       "id": "e07",
@@ -237,7 +249,8 @@
       "due": "2026-11-29",
       "source": "Canvas Modules W9",
       "standard": "写出所选回路与理由，推导长直导线、螺线管的 B",
-      "from": "2026-11-23"
+      "from": "2026-11-23",
+      "defer": "2027-01-27"
     },
     {
       "id": "e04",
@@ -246,7 +259,8 @@
       "blocks": 3,
       "due": "2026-12-01",
       "source": "Canvas Modules W4–5；自测：Capacitor Quiz",
-      "standard": "由 Gauss 定律推平板、同轴电容；写出两种介质界面的边界条件；quiz 做完"
+      "standard": "由 Gauss 定律推平板、同轴电容；写出两种介质界面的边界条件；quiz 做完",
+      "defer": "2027-01-27"
     },
     {
       "id": "e08",
@@ -256,7 +270,8 @@
       "due": "2026-12-06",
       "source": "Canvas Modules W10",
       "standard": "写积分与微分形式；算感应电动势并判断方向",
-      "from": "2026-11-30"
+      "from": "2026-11-30",
+      "defer": "2027-01-28"
     },
     {
       "id": "e09",
@@ -266,7 +281,8 @@
       "due": "2026-12-13",
       "source": "Canvas Modules W11",
       "standard": "推导螺线管自感、两回路互感",
-      "from": "2026-12-07"
+      "from": "2026-12-07",
+      "defer": "2027-01-28"
     },
     {
       "id": "e10",
@@ -276,7 +292,8 @@
       "due": "2026-12-17",
       "source": "Canvas Modules W12",
       "standard": "按 Canvas 发布的题做完",
-      "from": "2026-12-14"
+      "from": "2026-12-14",
+      "defer": "2027-01-28"
     },
     {
       "id": "e11",
@@ -287,7 +304,8 @@
       "source": "自选：Gauss、电容、Biot–Savart/Ampère、Faraday、互感各一题",
       "standard": "每题写出曲面或回路、选律理由、方向、单位",
       "from": "2026-12-14",
-      "kind": "test"
+      "kind": "test",
+      "defer": "2027-01-28"
     },
     {
       "id": "g01",
@@ -319,7 +337,8 @@
       "due": "2026-11-28",
       "source": "Canvas Modules W8",
       "standard": "一道短答：定义 → 案例事实 → 推论",
-      "from": "2026-11-18"
+      "from": "2026-11-18",
+      "defer": "2027-01-19"
     },
     {
       "id": "g05",
@@ -329,7 +348,8 @@
       "due": "2026-12-03",
       "source": "Canvas Modules W9",
       "standard": "一道短答：定义 → 案例事实 → 推论",
-      "from": "2026-11-25"
+      "from": "2026-11-25",
+      "defer": "2027-01-19"
     },
     {
       "id": "g03",
@@ -338,7 +358,8 @@
       "blocks": 4,
       "due": "2026-12-08",
       "source": "Canvas Modules W1–W5",
-      "standard": "全部题独立作答；WBS、Gantt、stage gate、product lifecycle 各能写出定义和用途"
+      "standard": "全部题独立作答；WBS、Gantt、stage gate、product lifecycle 各能写出定义和用途",
+      "defer": "2027-01-19"
     },
     {
       "id": "g06",
@@ -348,7 +369,8 @@
       "due": "2026-12-09",
       "source": "Canvas Modules W10",
       "standard": "一道短答：定义 → 案例事实 → 推论",
-      "from": "2026-12-02"
+      "from": "2026-12-02",
+      "defer": "2027-01-19"
     },
     {
       "id": "g07",
@@ -358,7 +380,8 @@
       "due": "2026-12-14",
       "source": "Canvas Modules W11",
       "standard": "一道场景论证短答",
-      "from": "2026-12-09"
+      "from": "2026-12-09",
+      "defer": "2027-01-19"
     },
     {
       "id": "g08",
@@ -368,7 +391,8 @@
       "due": "2026-12-18",
       "source": "Canvas Modules W12",
       "standard": "限时做一道 Gantt/成本计算题；记下老师说的考试范围",
-      "from": "2026-12-16"
+      "from": "2026-12-16",
+      "defer": "2027-01-20"
     },
     {
       "id": "p01",
@@ -407,27 +431,30 @@
       "course": "SNS",
       "title": "专题 2 · ODE 与初值",
       "blocks": 3,
-      "due": "2026-12-09",
+      "due": "2026-12-15",
       "source": "后续 100 题里的 ODE 与初值题组；讲义 §8.3，pp.174–178",
-      "standard": "闭卷从微分方程（含非零初值）写出 Y(s)，再求时域解；订正后做同型题"
+      "standard": "闭卷从微分方程（含非零初值）写出 Y(s)，再求时域解；订正后做同型题",
+      "from": "2026-12-13"
     },
     {
       "id": "s27",
       "course": "SNS",
       "title": "专题 3 · 系统响应与稳定性",
       "blocks": 3,
-      "due": "2026-12-10",
+      "due": "2026-12-17",
       "source": "后续 100 题里的系统响应题组；讲义 §8.4，pp.178–189",
-      "standard": "从 ODE 得 H(s)；由极点判断稳定性和阶跃响应形状；会用初值、终值定理"
+      "standard": "从 ODE 得 H(s)；由极点判断稳定性和阶跃响应形状；会用初值、终值定理",
+      "from": "2026-12-15"
     },
     {
       "id": "s28",
       "course": "SNS",
       "title": "专题 4 · 频率响应与 Bode",
       "blocks": 3,
-      "due": "2026-12-11",
+      "due": "2026-12-18",
       "source": "后续 100 题里的 Bode 题组；讲义 §8.5，pp.189–195",
-      "standard": "从 H(s) 画一、二阶 Bode 图；由 Bode 图反推传递函数（2025–26 卷 Q3 题型）"
+      "standard": "从 H(s) 画一、二阶 Bode 图；由 Bode 图反推传递函数（2025–26 卷 Q3 题型）",
+      "from": "2026-12-17"
     },
     {
       "id": "s29",
@@ -436,7 +463,8 @@
       "blocks": 3,
       "due": "2026-12-12",
       "source": "讲义 §9.2–9.7，pp.207–239；§9.8 Problems",
-      "standard": "RC/RLC（含非零初值、运放有源滤波）从建模到 H(s) 和时域响应，§9.8 至少两题全流程"
+      "standard": "RC/RLC（含非零初值、运放有源滤波）从建模到 H(s) 和时域响应，§9.8 至少两题全流程",
+      "defer": "2026-12-30"
     },
     {
       "id": "s30",
@@ -445,7 +473,8 @@
       "blocks": 3,
       "due": "2026-12-13",
       "source": "讲义 §7.3.3–7.6，pp.130–155；FDom Exercises 1–10",
-      "standard": "闭卷用 FT 性质算题；由输入频谱和 H(f) 得输出；FDom 10 题第一遍不看答案"
+      "standard": "闭卷用 FT 性质算题；由输入频谱和 H(f) 得输出；FDom 10 题第一遍不看答案",
+      "defer": "2026-12-29"
     },
     {
       "id": "s31",
@@ -454,7 +483,8 @@
       "blocks": 3,
       "due": "2026-12-14",
       "source": "讲义 §7.7–7.8，pp.155–161",
-      "standard": "Ch.7 Problems 与 Exam questions 独立做完，订正后合上答案重做关键步骤"
+      "standard": "Ch.7 Problems 与 Exam questions 独立做完，订正后合上答案重做关键步骤",
+      "defer": "2026-12-29"
     },
     {
       "id": "s32",
@@ -463,7 +493,8 @@
       "blocks": 3,
       "due": "2026-12-15",
       "source": "讲义 §2.6–2.8、§3.5–3.7、§6.2–6.8",
-      "standard": "判断线性/时不变/因果/稳定并写理由；画图解卷积重叠区间；从 RC ODE 得 h(t)、s(t)、DC gain"
+      "standard": "判断线性/时不变/因果/稳定并写理由；画图解卷积重叠区间；从 RC ODE 得 h(t)、s(t)、DC gain",
+      "defer": "2026-12-24"
     },
     {
       "id": "s33",
@@ -473,7 +504,8 @@
       "due": "2026-12-16",
       "source": "讲义 Ch.12，pp.291–306",
       "standard": "手算离散卷积；解释 aliasing；§12.6 Exam questions 做完",
-      "from": "2026-11-23"
+      "from": "2026-11-23",
+      "defer": "2026-12-31"
     },
     {
       "id": "s34",
@@ -482,7 +514,8 @@
       "blocks": 3,
       "due": "2026-12-17",
       "source": "讲义 Ch.13，pp.307–324",
-      "standard": "DTFS、DTFT 各算一题；写出 DT 系统频率响应；§13.6 Exam questions 做完"
+      "standard": "DTFS、DTFT 各算一题；写出 DT 系统频率响应；§13.6 Exam questions 做完",
+      "defer": "2027-01-03"
     },
     {
       "id": "s35",
@@ -492,7 +525,8 @@
       "due": "2026-12-18",
       "source": "讲义 Ch.14，pp.325–335",
       "standard": "求 z 变换与 ROC；由差分方程得 H(z) 并判断稳定性；§14.7 Exam questions 做完",
-      "from": "2026-12-10"
+      "from": "2026-12-10",
+      "defer": "2027-01-03"
     },
     {
       "id": "s36",
@@ -501,7 +535,8 @@
       "blocks": 3,
       "due": "2026-12-19",
       "source": "讲义 Ch.4–5（pp.67–100）、Ch.10–11（pp.251–290）；Canvas W10 数值积分与微分",
-      "standard": "画整流输出波形；写运放积分/微分器与单极点运放闭环 H(s)；由 DC 电机模型得二阶 H(s)；说明数值方法误差来源"
+      "standard": "画整流输出波形；写运放积分/微分器与单极点运放闭环 H(s)；由 DC 电机模型得二阶 H(s)；说明数值方法误差来源",
+      "defer": "2027-01-22"
     }
   ],
   "deadlines": [
@@ -600,6 +635,46 @@
       "course": "全科",
       "what": "个人考试时间表在这一周开放",
       "kind": "info"
+    },
+    {
+      "id": "d1216-mgt-info",
+      "date": "2026-12-16",
+      "time": "",
+      "course": "MGT",
+      "what": "W12 Revision 课（具体日期按课表，待核对）：记下老师说的考试范围和题型，写在速通手册 14 空白处",
+      "kind": "info"
+    },
+    {
+      "id": "d0118-mce-exam",
+      "date": "2027-01-18",
+      "time": "09:45",
+      "course": "MCE",
+      "what": "Microcontroller 考试，2 小时",
+      "kind": "info"
+    },
+    {
+      "id": "d0121-mgt-exam",
+      "date": "2027-01-21",
+      "time": "09:45",
+      "course": "MGT",
+      "what": "Management 考试，1 小时，今年占 50%",
+      "kind": "info"
+    },
+    {
+      "id": "d0126-sns-exam",
+      "date": "2027-01-26",
+      "time": "14:00",
+      "course": "SNS",
+      "what": "Signals and Systems 考试，3 小时",
+      "kind": "info"
+    },
+    {
+      "id": "d0129-em-exam",
+      "date": "2027-01-29",
+      "time": "09:45",
+      "course": "EM",
+      "what": "电磁学考试，2 小时",
+      "kind": "info"
     }
   ],
   "undated": [
@@ -617,29 +692,31 @@
       "date": "2026-12-21",
       "title": "路上、休息",
       "items": [
-        "默写各科公式与定义清单（10 分钟）"
+        "MCE 各专题要点默写（10 分钟）"
       ]
     },
     {
       "date": "2026-12-22",
-      "title": "MCE 诊断",
+      "title": "MCE T10 + SNS 逆变换二刷",
       "items": [
-        "MCE 2023–24 卷，120 分钟闭卷"
+        "MCE 题册 T10 SPI/I²C/缓冲：Combined Notes L19–20 + 补充题（1.5 h）",
+        "SNS 07b 逆变换第二套（按错题改编）+ 09/10 剩余题（2 h）"
       ]
     },
     {
       "date": "2026-12-23",
-      "title": "MCE 订正",
+      "title": "MCE 诊断",
       "items": [
-        "逐小问记失分原因",
-        "合上答案重做关键步骤"
+        "MCE 2023–24 卷，120 分钟闭卷（2 h）",
+        "逐小问订正，记失分原因（1 h）"
       ]
     },
     {
       "date": "2026-12-24",
-      "title": "EM 诊断",
+      "title": "SNS Q1 题册前半",
       "items": [
-        "EEEN10222 2023–24 卷，120 分钟，只做和今年范围重合的题"
+        "SNS 11 题册 A–D：能量功率、信号变换、阶跃/求导、周期，37 题（2.5 h）",
+        "MCE 12/23 错题重做（1 h）"
       ]
     },
     {
@@ -649,46 +726,52 @@
     },
     {
       "date": "2026-12-26",
-      "title": "EM 订正",
+      "title": "SNS Q1 后半 + Q2 起步",
       "items": [
-        "EM 订正并重做",
-        "MCE 12-22 错题第二次重做"
+        "SNS 11 题册 E–H：系统性质、输入输出对、定义、综合，32 题（2 h）",
+        "SNS 13 题册 A：冲激，8 题（40 分钟）",
+        "MCE 题册易错题二刷（40 分钟）"
       ]
     },
     {
       "date": "2026-12-27",
-      "title": "EMgmt 诊断",
+      "title": "SNS 整卷一",
       "items": [
-        "EMgmt 2023–24 卷，60 分钟 + 订正",
-        "SNS 2023–24 整卷，120 分钟闭卷 + 逐小问订正"
+        "SNS 2023–24 整卷，120 分钟闭卷（2 h）",
+        "对官方解答按给分点订正（1.5 h）"
       ]
     },
     {
       "date": "2026-12-28",
-      "title": "SNS 专题：Q1 类",
+      "title": "SNS 卷积",
       "items": [
-        "连续时间信号与系统：讲义 §2.7、§3.6 Exam questions"
+        "SNS 13 题册 B–E：阶跃卷积、分段卷积、因果稳定、证明，32 题（2.5 h）",
+        "MCE T4/T8 读代码题重做（1 h）"
       ]
     },
     {
       "date": "2026-12-29",
-      "title": "SNS 专题：Q2 类",
+      "title": "SNS Fourier",
       "items": [
-        "卷积与 Fourier：讲义 §6.7、§7.8 Exam questions"
+        "SNS 13 题册 F–H：Fourier 变换、频率响应、FS/滤波/Gibbs，35 题（3 h）",
+        "MCE T5/T7/T9 计算题重做（40 分钟）",
+        "有余力：FDom Exercises 或 EEEN20262 Q1（可选）"
       ]
     },
     {
       "date": "2026-12-30",
-      "title": "SNS 专题：Q3 类",
+      "title": "SNS Q3 综合",
       "items": [
-        "Laplace、系统响应、Bode：讲义 §8.7，加 §9.8 选两题"
+        "SNS Laplace 综合：讲义 §8.7 + 2026 年 1 月卷 Q3（2 h）",
+        "SNS s 域电路：§9.8 选两题全流程（1.5 h）"
       ]
     },
     {
       "date": "2026-12-31",
-      "title": "SNS 专题：Q4 类",
+      "title": "SNS 离散前半",
       "items": [
-        "离散时间：讲义 §12.6、§13.6、§14.7 Exam questions"
+        "SNS 15 题册 A–D：采样混叠、周期性、离散卷积、h[n] 因果稳定，32 题（2.5 h）",
+        "SNS 12/27 整卷错题重做（1 h）"
       ]
     },
     {
@@ -698,125 +781,244 @@
     },
     {
       "date": "2027-01-02",
-      "title": "MCE、EM 专题",
+      "title": "MCE 模拟一",
       "items": [
-        "MCE 四类各手写一题：C++/ADC、interrupts/timers、FSM、memory/serial",
-        "EM 推导各一题：Gauss、电容、Biot–Savart/Ampère、Faraday、互感"
+        "MCE 2022–23 卷，120 分钟闭卷（2 h）",
+        "订正（1 h）"
       ]
     },
     {
       "date": "2027-01-03",
-      "title": "弹性日",
+      "title": "SNS 离散后半",
       "items": [
-        "补本周没做完的",
-        "全科错题换一道同型题复测"
+        "SNS 15 题册 E–G：DTFS、DTFT、z 变换，29 题（2.5 h）",
+        "MCE 1/2 错题重做（1 h）"
       ]
     },
     {
       "date": "2027-01-04",
-      "title": "SNS 模拟一",
+      "title": "SNS 3 小时模拟一",
       "items": [
-        "SNS 2024–25 整卷，120 分钟，合卷后再看解答"
+        "SNS 2024–25 整卷 + 讲义 Ch12–14 Exam questions 选一题，按 3 小时闭卷"
       ]
     },
     {
       "date": "2027-01-05",
-      "title": "SNS 订正 + EMgmt",
+      "title": "SNS 订正 + MCE",
       "items": [
-        "对官方解答按给分点订正",
-        "EMgmt 2024–25 卷，60 分钟"
+        "SNS 1/4 模拟按给分点订正（1.5 h）",
+        "MCE：EEEN20019 旧卷按专题挑题（1.5 h）"
       ]
     },
     {
       "date": "2027-01-06",
-      "title": "MCE 模拟",
+      "title": "SNS 差分方程 + 错题",
       "items": [
-        "MCE 2024–25 整卷，120 分钟"
+        "SNS 15 题册 H：差分方程→响应，14 题（1.5 h）",
+        "SNS 错题重做（1 h）",
+        "MCE 错题二刷（1 h）"
       ]
     },
     {
       "date": "2027-01-07",
-      "title": "MCE、EMgmt 订正",
+      "title": "弹性日",
       "items": [
-        "MCE 订正并重做",
-        "EMgmt 订正"
+        "补前面没做完的（3 h）"
       ]
     },
     {
       "date": "2027-01-08",
-      "title": "EM 模拟",
+      "title": "SNS 3 小时模拟二",
       "items": [
-        "EEEN10222 2024–25 卷，120 分钟"
+        "SNS 2025–26 整卷 + 讲义 Ch12–14 Exam questions 选一题，按 3 小时闭卷"
       ]
     },
     {
       "date": "2027-01-09",
-      "title": "EM 订正",
+      "title": "MCE 模拟二",
       "items": [
-        "EM 订正并重做",
-        "SNS 01-04 错题第二次重做"
+        "MCE 2024–25 卷，120 分钟闭卷（最后一次）（2 h）",
+        "订正（1 h）"
       ]
     },
     {
       "date": "2027-01-10",
-      "title": "SNS 模拟二",
+      "title": "SNS 订正",
       "items": [
-        "SNS 2025–26 整卷，120 分钟"
+        "SNS 1/8 模拟订正（1.5 h）",
+        "SNS 薄弱专题对应题册再做一组（1.5 h）"
       ]
     },
     {
       "date": "2027-01-11",
-      "title": "SNS 订正",
+      "title": "MCE 错题三刷",
       "items": [
-        "对官方解答按给分点订正",
-        "MCE 错题重做"
+        "MCE 全部错题三刷 + Tutorial Questions（3 h）"
       ]
     },
     {
       "date": "2027-01-12",
-      "title": "收尾",
+      "title": "SNS 薄弱专题",
       "items": [
-        "EMgmt 2025–26 卷，60 分钟 + 订正",
-        "全科错题最后一轮"
+        "SNS 薄弱专题（2.5 h）",
+        "手机看 EMgmt 速通手册 14 第 1、2 节（15 分钟）"
       ]
     },
     {
       "date": "2027-01-13",
       "title": "返程",
       "items": [
-        "公式与定义默写（15 分钟）",
         "早睡"
       ]
+    },
+    {
+      "date": "2027-01-14",
+      "title": "MCE 冲刺",
+      "items": [
+        "MCE Example Programs 通读：先写预期行为再对照（2.5 h）",
+        "SNS 保温：错题一道（50 分钟）"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "title": "MCE 冲刺",
+      "items": [
+        "MCE 薄弱专题题册重做（2.5 h）",
+        "SNS 保温：错题一道（50 分钟）"
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "title": "MCE 冲刺",
+      "items": [
+        "MCE T10 再过一遍 + 薄弱专题（2.5 h）",
+        "SNS 保温：错题一道（50 分钟）"
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "title": "MCE 考前",
+      "items": [
+        "MCE 要点闭卷默写（1 h）",
+        "一套 10 题混合限时（1.5 h）",
+        "早睡"
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "title": "MCE 考试 09:45",
+      "items": [
+        "下午休息"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "title": "EMgmt 速通一",
+      "items": [
+        "EMgmt 速通手册 14 第 1–3 节 + W8–W11 定义清单（1.5 h）",
+        "EMgmt 2023–24 卷，60 分钟 + 订正（1.5 h）"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "title": "EMgmt 速通二",
+      "items": [
+        "EMgmt 2024–25 卷，60 分钟 + 订正（1.5 h）",
+        "EMgmt 2025–26 卷，60 分钟 + 订正；Gantt/资源成本计算题再算一遍（1.5 h）"
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "title": "EMgmt 考试 09:45",
+      "items": [
+        "下午：SNS 错题本过一遍（1.5 h）"
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "title": "SNS 冲刺",
+      "items": [
+        "SNS 电路杂项：整流、运放、DC 电机、数值方法（讲义 Ch4–5、Ch10–11）（1.5 h）",
+        "SNS 薄弱专题题册重做（2 h）"
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "title": "SNS 冲刺",
+      "items": [
+        "SNS 错题最多的一套卷重做，按 3 小时"
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "title": "SNS 冲刺",
+      "items": [
+        "订正 + 薄弱专题（3 h）"
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "title": "SNS 考前",
+      "items": [
+        "formtabsV2 和定义默写（1 h）",
+        "各题册每组挑一题快速过（2 h）",
+        "早睡"
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "title": "SNS 考试 14:00",
+      "items": [
+        "晚上读 EM 速通手册 13 必背清单（30 分钟）"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "title": "EM 速通一",
+      "items": [
+        "EM 速通手册 13：定义必背 + Gauss、电容、Ampère 推导（2 h）",
+        "EEEN10222 2023–24 卷中和今年范围重合的题（1.5 h）"
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "title": "EM 速通二",
+      "items": [
+        "EM Faraday、互感、Biot–Savart 推导（1.5 h）",
+        "EEEN10222 2024–25 卷重合题（1.5 h）",
+        "定义默写（20 分钟）"
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "title": "EM 考试 09:45",
+      "items": []
     }
   ],
   "print": [
     {
       "course": "SNS",
-      "what": "2023–24、2024–25、2025–26 三套题卷；三套官方解答单独装订，做完再看"
+      "what": "题册 07b、11、13、15（答案 08b、12、14、16 单独装订）；2023–24、2024–25、2025–26 三套题卷（官方解答单独装订）；formtabsV2"
     },
     {
       "course": "SNS",
-      "what": "讲义各章 Exam questions：§2.7、§3.6、§6.7、§7.8、§8.7、§9.8、§12.6、§13.6、§14.7"
-    },
-    {
-      "course": "SNS",
-      "what": "Laplace 变换表 §8.9（p.202）、z 变换表 §14.5（p.333）、Solution Manual 对应章节"
+      "what": "讲义各章 Exam questions：§8.7、§9.8、§12.6、§13.6、§14.7；Laplace 表 §8.9（p.202）、z 变换表 §14.5（p.333）"
     },
     {
       "course": "MCE",
-      "what": "2023–24、2024–25 两套题卷；Example Programs"
+      "what": "专题考题册 11（答案 12 单独装订）；2022–23、2023–24、2024–25 三套题卷；Tutorial Questions"
     },
     {
       "course": "EM",
-      "what": "EEEN10222 2023–24、2024–25 两套旧课卷"
+      "what": "不用打印：1/27–28 回来用电脑做速通手册 13 和 EEEN10222 旧卷"
     },
     {
       "course": "MGT",
-      "what": "2023–24、2024–25、2025–26 三套题卷；W1–W5 exam-style questions 与答案"
+      "what": "不用打印：1/19–20 回来做三套卷；假期只在手机看速通手册 14 第 1、2 节"
     },
     {
       "course": "全科",
-      "what": "空白答题纸；各科一页公式与定义清单（自己手写）"
+      "what": "两本 A4 空白本；计算器"
     }
   ]
 }
